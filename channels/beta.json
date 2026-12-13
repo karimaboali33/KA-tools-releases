@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "notes": "UPDATED NEW VERSION ",
+  "version": "1.2.0",
+  "notes": "updated",
   "files": {
-    "2023": { "url": "https://github.com/karimaboali33/KA-tools-releases/releases/download/v1.1.0/ADDIN_REVIT_2023.zip", "sha256": "7b388023a282919f4b0842c2416ffcd24a3ea026fda4859dd65bd6385a6c3095" },
-    "2024": { "url": "https://github.com/karimaboali33/KA-tools-releases/releases/download/v1.1.0/ADDIN_REVIT_2024.zip", "sha256": "836c724a1c377311949e2745298c5a4e2d9803de24b8ae6375b9542ecb711db7" }
+    "2023": { "url": "https://github.com/karimaboali33/KA-tools-releases/releases/download/v1.2.0/ADDIN_REVIT_2023.zip", "sha256": "21fe5e33d312af9da5299df46ebaaf70527d9bcd079bedc60a006f38e5b2780c" },
+    "2024": { "url": "https://github.com/karimaboali33/KA-tools-releases/releases/download/v1.2.0/ADDIN_REVIT_2024.zip", "sha256": "30ef6179b2c879cbe919f18bef4bf6bc63ecac4a97f10e8b980bd17ee0f9d692" }
   }
 }
